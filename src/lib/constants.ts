@@ -1,0 +1,6 @@
+export const GIPHY_CONFIG = {
+  SEARCH_LIMIT: 24,
+  DEBOUNCE_MS: 400,
+  RANDOM_COUNT: 3,
+  INTERSECTION_THRESHOLD: 0.25,
+} as const;
